@@ -60,7 +60,11 @@ dependencies = [
     "zstandard>=0.15,<=0.23.0",
     # browserup deps
     "falcon>=3.1.0",
-    "falcon-apispec@git+https://github.com/browserup/falcon-apispec#egg=falcon-apispec",
+
+    # RD-57249: Use our cached wheel to speed up installs
+    # (from falcon-apispec@git+https://github.com/browserup/falcon-apispec#egg=falcon-apispec)
+    "falcon-apispec==0.5.0",
+
     "marshmallow>=3.26.2,<=3.26.2",  # RD-56849: later versions of marshmallow break har_schemas.py
     "falcon-apispec>=0.4.0",
     "python-dateutil>=2.8.1",
